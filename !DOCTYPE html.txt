@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AntoineMystèreIndustries</title>
+    <style>
+        body {
+            background-color: #000;
+            color: white;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        h1 {
+            letter-spacing: 5px;
+            text-transform: uppercase;
+        }
+        .image-container img {
+            max-width: 300px;
+            border: 2px solid #555;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+        .image-container img:hover {
+            transform: scale(1.05);
+            border-color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>AntoineMystèreIndustries</h1>
+
+    <div class="image-container">
+        <a href="https://www.tiktok.com/@antoinelebgdu78" target="_blank">
+            <img src="votre-image-aigle.jpg" alt="Mystère Antoine">
+        </a>
+    </div>
+
+    <p>Cliquez sur l'image pour découvrir la vérité...</p>
+
+</body>
+</html>
